@@ -2,6 +2,9 @@
 
 _kursiv_
 
+**bold**
+
+`code`
 
 Meine erste Testseite...
 
